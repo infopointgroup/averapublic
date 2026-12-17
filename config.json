@@ -1,0 +1,35 @@
+{
+  "configVersion": 1,
+  "updatedAt": "2026-12-16T00:00:00Z",
+
+  "EXPO_PUBLIC_SUPABASE_URL": "https://ndtvhplgrqbckaljfecx.supabase.co",
+  "EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY": "sb_publishable_jxWueQ3t1qfnb8onzvCG_A_-GQRLsx0",
+  "EXPO_PUBLIC_AI_SERVICE_URL": "https://experiment-app-ai-d7dqbpacgrdagpcn.centralindia-01.azurewebsites.net",
+  "EXPO_PUBLIC_WEATHER_SERVICE_URL": "https://experiment-app-ai-azf-gnhbe9aufnbffqc3.centralindia-01.azurewebsites.net",
+
+  "API_BASE_URL": "https://example.com",
+  "MEDIA_PUBLIC_BASE_URL": "https://r2.dev",
+
+  "APP_CONTROL": {
+    "minSupportedVersion": "1.0.0",
+    "latestVersion": "1.0.0",
+    "forceUpdate": false,
+    "maintenanceMode": false,
+    "maintenanceMessage": "We are doing quick maintenance. Please check back soon.",
+    "androidStoreUrl": "https://google.com",
+    "iosStoreUrl": "https://apple.com"
+  },
+
+  "LINKS": {
+    "privacyPolicyUrl": "https://yourdomain.com",
+    "termsUrl": "https://yourdomain.com",
+    "accountDeletionUrl": "https://yourdomain.com",
+    "supportEmail": "support@yourdomain.com"
+  },
+
+  "FEATURES": {
+    "enableAiService": true,
+    "enableWeatherService": true,
+    "enablePayments": true
+  }
+}
